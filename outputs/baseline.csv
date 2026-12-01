@@ -1,0 +1,2 @@
+method,n_features,test_accuracy,test_f1,selection_time_s,train_accuracy,train_f1,fit_time_s
+Baseline (all features),30,0.9883040935672515,0.9906542056074766,,0.9874371859296482,0.9900596421471173,0.012105529000109527

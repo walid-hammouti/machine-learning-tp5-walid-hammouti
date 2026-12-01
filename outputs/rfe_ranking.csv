@@ -1,0 +1,31 @@
+feature,selected,ranking
+mean radius,False,3
+mean texture,False,8
+mean perimeter,False,7
+mean area,True,1
+mean smoothness,False,15
+mean compactness,False,2
+mean concavity,False,9
+mean concave points,True,1
+mean symmetry,False,19
+mean fractal dimension,False,20
+radius error,False,4
+texture error,False,10
+perimeter error,False,14
+area error,True,1
+smoothness error,False,17
+compactness error,False,6
+concavity error,False,16
+concave points error,False,12
+symmetry error,False,11
+fractal dimension error,False,13
+worst radius,True,1
+worst texture,True,1
+worst perimeter,True,1
+worst area,True,1
+worst smoothness,True,1
+worst compactness,False,21
+worst concavity,False,5
+worst concave points,True,1
+worst symmetry,True,1
+worst fractal dimension,False,18

@@ -1,0 +1,6 @@
+method,features
+Forward Selection,"mean radius, mean texture, mean perimeter, mean compactness, texture error, smoothness error, worst radius, worst texture, worst perimeter, worst smoothness"
+Backward Elimination,"texture error, area error, smoothness error, fractal dimension error, worst radius, worst texture, worst perimeter, worst smoothness, worst concavity, worst symmetry"
+RFE,"mean area, mean concave points, area error, worst radius, worst texture, worst perimeter, worst area, worst smoothness, worst concave points, worst symmetry"
+RFECV,"mean area, area error, worst radius, worst texture, worst perimeter, worst area, worst smoothness, worst concave points"
+RFE linear SVC,"area error, worst radius, worst texture, worst perimeter, worst area, worst smoothness, worst compactness, worst concavity, worst concave points, worst symmetry"
